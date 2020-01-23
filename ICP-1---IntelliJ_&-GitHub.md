@@ -4,28 +4,24 @@ https://github.com/Alshaikh1abbas/CS5560-KDM
 # Requirements:
 In our first lab our goal was to
 1. Create a Scala project 
- a- In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
+*   a- In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 2. Create GitHub Account. 
- a- Create CS5560<your name>ICPSubmission repository in remote Github. Clone it to local machine.
- b- In the repository push your projects (scala) into ICP Submission1 folder
- c- Write a brief report on your submission using Wiki Page
+*   a- Create CS5560<your name>ICPSubmission repository in remote Github. Clone it to local machine.
+*   b- In the repository push your projects (scala) into ICP Submission1 folder
+*   c- Write a brief report on your submission using Wiki Page
 
-
-# Objectives:
-Imitate our traffic light using LEDs, cables, and Arduino.
-Approaches/ Methods:
-1)Following given guidelines to achieve the main objective.
-2)We changed the order in which LEDs will light first.
-3)Increase the delay time up to 500 instead 250.
 
 # Workflow:
-We got the cables connection wrong. After we checked with code to troubleshoot the connection, we found out that the connection wasn’t connected in the correct way. Next, we changed the connection and adjusted the code to work as traffic light.
+1. 1st, 
+2. 2nd, 
+3. 3rd, 
+4. final, 
 
-# Circuit Diagram:
+# Screenshots:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_1/pic_1.png)
 
 # For video check this link below : 
-[ICP 1 Video](https://youtu.be/4bghA6ImdnI)
+in this ICP there is no video require so far.
 
 # Parameters:
 We changed the code and added light order and increasing the delay time.
