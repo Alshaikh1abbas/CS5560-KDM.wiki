@@ -20,7 +20,7 @@ In our first lab our goal was to
 
 # Screenshots:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_1/pic_1.png)
-
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_1/pic_2.png)
 
 # For video check this link below : 
 in this ICP there is no video require so far.
