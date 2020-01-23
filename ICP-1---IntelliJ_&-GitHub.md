@@ -10,21 +10,21 @@ In our first lab our goal was to
 *   b- In the repository push your projects (scala) into ICP Submission1 folder
 *   c- Write a brief report on your submission using Wiki Page
 
-
 # Workflow:
-1. 1st, 
-2. 2nd, 
-3. 3rd, 
-4. final, 
+1. 1st, I installed IntelliJ on my laptop. 
+2. Then, I added Scala in my Project.
+3. 3rd, Used this link to instal the (Spark Project Core » 3.0.0-preview2)
+[Link Here](https://mvnrepository.com/artifact/org.apache.spark/spark-core_2.12/3.0.0-preview2)
+4. 4th, Install GitHub on my laptop and connected to my account.
+5. Finally, created wiki report.
 
 # Screenshots:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_1/pic_1.png)
 
+
 # For video check this link below : 
 in this ICP there is no video require so far.
 
-# Parameters:
-We changed the code and added light order and increasing the delay time.
 
 # Evaluation & Discussion:
 First, we faced electrical connection issue and after help from the instructor the connection worked. We learned how to connect Arduino and circuit board and how to upload code to it. Also, we understand how adjust the code to imitate the traffic light.
