@@ -27,9 +27,7 @@ in this ICP there is no video require so far.
 
 
 # Evaluation & Discussion:
-First, we faced electrical connection issue and after help from the instructor the connection worked. We learned how to connect Arduino and circuit board and how to upload code to it. Also, we understand how adjust the code to imitate the traffic light.
+First, I faced issue installing apps but i manged to solve them very quick.
 
 # Conclusion:
-In conclusion, we struggled with some electrical connection experience and code adjustment; However, we learned how the power was distributed through the Arduino board and how the pin nodes’ codes could give the orders to the LED lights to be working as a traffic light.  
- 
-
+In conclusion, I was able to do assignment one with some help.  
