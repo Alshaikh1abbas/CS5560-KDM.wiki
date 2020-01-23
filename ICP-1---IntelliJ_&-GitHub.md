@@ -22,7 +22,7 @@ Approaches/ Methods:
 We got the cables connection wrong. After we checked with code to troubleshoot the connection, we found out that the connection wasn’t connected in the correct way. Next, we changed the connection and adjusted the code to work as traffic light.
 
 # Circuit Diagram:
-![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%201/D1.png)
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_1/pic_1.png)
 
 # For video check this link below : 
 [ICP 1 Video](https://youtu.be/4bghA6ImdnI)
