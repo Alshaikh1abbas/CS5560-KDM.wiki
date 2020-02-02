@@ -29,9 +29,9 @@ d.	Sentiment Analysis
 4. Downloaded, StandfordCoreNLPAPI.
 5. Then, copied English  language  jar file and save it within  the CoreNLPunzip  folder
 7. I run command prompt in the same folder which is this command : 
-* java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000
+`java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000`
 8. on python typed these codes;
-* from stanfordcorenlp import StanfordCoreNLP
+`from stanfordcorenlp import StanfordCoreNLP
 # Preset
 host = 'http://localhost'
 port = 9000
@@ -51,6 +51,7 @@ print(nlp.parse(sentence))
 print(nlp.dependency_parse(sentence))
 # Close Stanford Parser
 nlp.close()
+`
 9. then on terminal typed Python new.py to run the application 
 10. Finally, created wiki report and recorded YouTube video.
 
