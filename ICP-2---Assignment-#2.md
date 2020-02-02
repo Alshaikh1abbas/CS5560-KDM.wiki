@@ -62,7 +62,7 @@ d.	Sentiment Analysis
 
 
 # For video check this link below : 
-Link:
+[YouTube Link](https://youtu.be/lUZVnpDRbog)
 
 # Evaluation & Discussion:
 First, I faced issue installing apps and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i manged to solve them very quick.
