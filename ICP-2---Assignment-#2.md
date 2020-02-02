@@ -50,6 +50,17 @@ d.	Sentiment Analysis
 **Tokenize**
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Tokenize.png)
 
+# Codes & Files Links:
+**Lab2 source code.tex**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Lab2%20source%20code.tex)
+
+**command for the icp2.txt**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/command%20for%20the%20icp2.txt)
+
+**Task.txt**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Task.txt)
+
+
 # For video check this link below : 
 Link:
 
