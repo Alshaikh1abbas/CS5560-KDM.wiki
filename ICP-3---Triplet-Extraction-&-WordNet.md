@@ -4,64 +4,33 @@
 * **Class ID:** 2
 
 ## Requirements:
-*Using python library/custom code perform the following tasks:
-A- IE: Triplet Extraction:
--Perform triplet extraction on input sentences.            
-B- WordNet Task:
-    -Perform following lexical relations:
-     1. Hyponym (a more specific concept).
-     2. Hypernym (a more general concept).
-     3. Meronym (denotes a part of something).
-     4. Holonym (denotes a membership to something).
-     5. Entailment (denotes how verbs are involved).
+### Using python library/custom code perform the following tasks:
+**A- IE: Triplet Extraction:**
+Perform triplet extraction on input sentences.
+            
+**B- WordNet Task:**
+    Perform following lexical relations:
+*      1. Hyponym (a more specific concept).
+*      2. Hypernym (a more general concept).
+*      3. Meronym (denotes a part of something).
+*      4. Holonym (denotes a membership to something).
+*      5. Entailment (denotes how verbs are involved).
 
 
-# Workflow:
+## Workflow:
 1. I installed Python and Java on my laptop. 
 2. Creating a PycharmProject named as "New".
-3. on terminalrun this command ->pip  install stanfordcorenlp
-4. Downloaded, StandfordCoreNLPAPI.
-5. Then, copied English  language  jar file and save it within  the CoreNLPunzip  folder
-7. I run command prompt in the same folder which is this command : 
-`java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000`
-8. on python typed these codes; (Lab2 source code) from spreadsheet.
+3. 
+4. 
 9. then on terminal typed Python new.py to run the application 
-10. Finally, created wiki report and recorded YouTube video.
+10. Finally, created wiki report and Recorded YouTube video.
+
 
 # Part 1 of the Assignment;
-for the (POS, NER & Co-reference) parts for each sentence will be like this :
-**a-The dog saw John in the park**
-* POS： [('The', 'DT'), ('dog', 'NN'), ('saw', 'VBD'), ('John', 'NNP'), ('in', 'IN'), ('the', 'DT'), ('park', 'NN')]
-* Coref::[(saw Coref to The dog)]
 
-**b-The little bear saw the fine fat trout in the rocky brook**
+# Part 2 of the Assignment;
 
-* POS： [('The', 'DT'), ('little', 'JJ'), ('bear', 'NN'), ('saw', 'VBD'), ('the', 'DT'), ('fine', 'JJ'), ('fat', 'JJ'), ('trout', 'NNS'), ('in', 'IN'), ('the', 'DT'), ('rocky', 'JJ'), ('brook
-', 'NN')]
-* Coref::[(saw Coref to little bear)]
-
-
-
-# Screenshots: Part 2 of the Assignment;
-
-**Connect to the server**
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Connect%20to%20the%20server.png)
-
-**code on python**
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/code%20on%20python.png)
-
-**POS**
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/POS.png)
-
-**Tokenize**
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Tokenize.png)
-
-# Codes & Files Links:
-**Lab2 source code.tex**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Lab2%20source%20code.tex)
-
-**command for the icp2.txt**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/command%20for%20the%20icp2.txt)
+# Screenshots:
 
 **Task.txt**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Task.txt)
