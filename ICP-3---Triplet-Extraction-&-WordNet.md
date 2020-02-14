@@ -37,6 +37,7 @@ Perform triplet extraction on input sentences.
 
 **Triplet Extraction**
 Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Triplets%20Code.txt)
+
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Triplets.png)
 
@@ -46,7 +47,7 @@ Screenshot for results:
 
 *1-Hyponym.
 Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
-Screenshot for results:
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
 
 *2-Hypernym.
