@@ -44,35 +44,35 @@ Screenshot for results:
 
 ## Part B of the Assignment;
 **WordNet Tasks**
-
+<br> 
 *1-Hyponym.
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
 <br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
 
 *2-Hypernym.
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hypernym%20Code.txt)
-Screenshot for results:
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hypernym%20Code.txt)
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hypernym.png)
 
 *3-Meronym.
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Meronym%20Code.txt)
-Screenshot for results:
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Meronym%20Code.txt)
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Meronym.png)
 
 *4-Holonym.
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
-Screenshot for results:
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Holonym.png)
 
 *5-Entailment
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Entailment%20Code.txt)
-Screenshot for results:
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Entailment%20Code.txt)
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Entailment%20.png)
 
 *WordNet:
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/WordNet%20Code.txt)
-Screenshot for results:
+<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/WordNet%20Code.txt)
+<br> Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/WordNet.png)
 
 
