@@ -3,25 +3,17 @@
 * **Name:** Abbas Alshaikh
 * **Class ID:** 2
 
-# Requirements:
-In our second lab our goal was to
-1.	Generate the following NLP tasks for the following sentence manually
-Input: 
-a.	The dog saw John in the park
-b.	The little bear saw the fine fat trout in the rocky brook.
-
-NLP Tasks:
-a.	Part-of-speech (POS) tagger
-b.	Named entity recognizer (NER)
-c.	Co-reference resolution system
-
-2.	Create an NLP project for the following tasks using CoreNLP
-Input: Choose Dataset from the web (a text file)
-NLP Tasks:
-a.	Part-of-speech (POS) tagger
-b.	Named entity recognizer (NER)
-c.	Co-reference resolution system
-d.	Sentiment Analysis
+## Requirements:
+*Using python library/custom code perform the following tasks:
+A- IE: Triplet Extraction:
+-Perform triplet extraction on input sentences.            
+B- WordNet Task:
+    -Perform following lexical relations:
+     1. Hyponym (a more specific concept).
+     2. Hypernym (a more general concept).
+     3. Meronym (denotes a part of something).
+     4. Holonym (denotes a membership to something).
+     5. Entailment (denotes how verbs are involved).
 
 
 # Workflow:
