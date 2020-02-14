@@ -37,31 +37,43 @@ Perform triplet extraction on input sentences.
 **Triplet Extraction**
 Code: Link
 Screenshot for results:
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Triplets.png)
+
 
 ## Part B of the Assignment;
 **WordNet Tasks**
 
+
+
 *1-Hyponym.
 Code: Link
 Screenshot for results:
-
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
 
 *2-Hypernym.
 Code: Link
 Screenshot for results:
-
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hypernym.png)
 
 *3-Meronym.
 Code: Link
 Screenshot for results:
-
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Meronym.png)
 
 *4-Holonym.
 Code: Link
 Screenshot for results:
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Holonym.png)
 
+*5-Entailment
+Code: Link
+Screenshot for results:
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Entailment%20.png)
 
-*5-Entailment 
+*WordNet:
+Code: Link
+Screenshot for results:
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/WordNet.png)
 
 
 **Task.txt**
