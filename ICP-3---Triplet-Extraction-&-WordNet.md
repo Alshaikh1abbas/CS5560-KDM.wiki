@@ -26,9 +26,9 @@ Perform triplet extraction on input sentences.
 10. Finally, created wiki report and Recorded YouTube video.
 
 
-# Part 1 of the Assignment;
+# Part A of the Assignment;
 
-# Part 2 of the Assignment;
+# Part B of the Assignment;
 
 # Screenshots:
 
