@@ -18,12 +18,15 @@ Perform triplet extraction on input sentences.
 
 
 ## Workflow:
-1. I installed Python and Java on my laptop. 
+1. import json file from stanfordcorenlp folder. 
 2. Creating a PycharmProject named as "New".
-3. 
-4. 
-9. then on terminal typed Python new.py to run the application 
-10. Finally, created wiki report and Recorded YouTube video.
+3. run command prompt in the same folder which is this command : 
+`java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000`
+4. most examples use these two:
+> The biggest natural disaster in 2020 was the burning of the Amazon rainforest fire.
+> The biggest natural disaster in 2020 was Coronavirus spread in China.
+5. then on terminal typed Python new.py to run the application 
+6. Finally, created wiki report and Recorded YouTube video.
 
 
 # Part A of the Assignment;
