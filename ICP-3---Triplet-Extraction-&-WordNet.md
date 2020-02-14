@@ -47,7 +47,7 @@ Screenshot for results:
 <br> 
 **1-Hyponym.**
 <br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
-<br> Screenshot for results:
+<br> Screenshot for results:<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
 
 **2-Hypernym.**
