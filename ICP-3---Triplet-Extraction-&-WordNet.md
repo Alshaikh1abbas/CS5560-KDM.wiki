@@ -25,15 +25,44 @@ Perform triplet extraction on input sentences.
 4. most examples use these two:
 > The biggest natural disaster in 2020 was the burning of the Amazon rainforest fire.
 > The biggest natural disaster in 2020 was Coronavirus spread in China.
-5. then on terminal typed Python new.py to run the application 
+5. then on terminal typed Python new.py to run the application.
+6. Implement codes
 6. Finally, created wiki report and Recorded YouTube video.
 
+-------------------------------------------
 
-# Part A of the Assignment;
+# Implementation
 
-# Part B of the Assignment;
+## Part A of the Assignment;
+**Triplet Extraction**
+Code: Link
+Screenshot for results:
 
-# Screenshots:
+## Part B of the Assignment;
+**WordNet Tasks**
+
+*1-Hyponym.
+Code: Link
+Screenshot for results:
+
+
+*2-Hypernym.
+Code: Link
+Screenshot for results:
+
+
+*3-Meronym.
+Code: Link
+Screenshot for results:
+
+
+*4-Holonym.
+Code: Link
+Screenshot for results:
+
+
+*5-Entailment 
+
 
 **Task.txt**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Task.txt)
@@ -43,12 +72,15 @@ Perform triplet extraction on input sentences.
 [YouTube Link](https://youtu.be/lUZVnpDRbog)
 
 # Evaluation & Discussion:
-First, I faced issue installing apps and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i manged to solve them very quick.
+First, I faced issue installing sparks with python then i had to install python 2.4.17 to get it works.
+and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i manged to solve them very quick.
 this was the orginal command:
 java -mx4M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000
 and this new command solved it:
 java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000
 just downgrade form 4G to 1G.
+however, the memory size wasn't enough to lunch the file so i had to make it up to 3Mb.
+
 
 # Conclusion:
-In conclusion, I was able to do assignment 2 with some help from google and my classmate. And I learned how to modify texts using Python.
+In conclusion, I was able to do assignment 3 with some help from google and my classmate. And I learned how to modify texts using Python. However, this icp was hard to apply even with helps.
