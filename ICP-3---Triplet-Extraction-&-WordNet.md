@@ -34,8 +34,9 @@ Perform triplet extraction on input sentences.
 # Implementation
 
 ## Part A of the Assignment;
+
 **Triplet Extraction**
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Triplets%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Triplets.png)
 
@@ -43,45 +44,45 @@ Screenshot for results:
 ## Part B of the Assignment;
 **WordNet Tasks**
 
-
-
 *1-Hyponym.
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
 
 *2-Hypernym.
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hypernym%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hypernym.png)
 
 *3-Meronym.
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Meronym%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Meronym.png)
 
 *4-Holonym.
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Holonym.png)
 
 *5-Entailment
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Entailment%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Entailment%20.png)
 
 *WordNet:
-Code: Link
+Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/WordNet%20Code.txt)
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/WordNet.png)
 
 
-**Task.txt**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_2/Task.txt)
+**Source Code.py**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Code%20Source.py)
+
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_3)
 
 
 # For video check this link below : 
-[YouTube Link](https://youtu.be/lUZVnpDRbog)
+[YouTube Link](wwwwwwwwwww)
 
 # Evaluation & Discussion:
 First, I faced issue installing sparks with python then i had to install python 2.4.17 to get it works.
