@@ -1,5 +1,7 @@
-# Github links:
-https://github.com/Alshaikh1abbas/CS5560-KDM
+### Student Info:
+* **Github:** [GitHub Link](https://github.com/Alshaikh1abbas/CS5560-KDM)
+* **Name:** Abbas Alshaikh
+* **Class ID:** 2
 
 # Requirements:
 In our first lab our goal was to
