@@ -150,7 +150,7 @@ The TF-IDF results came out very different for b which is understandable seeing 
 <br><br>
 
 ### Screenshot for results:
-****There is no screenshot for this ICP :) .<br><br>
+**There is no screenshot for this ICP :) .**<br><br>
 
 **Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_5)
 
