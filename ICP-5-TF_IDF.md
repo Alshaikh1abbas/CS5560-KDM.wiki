@@ -16,12 +16,11 @@
 
 3. Compare the results from (a) , (b) and (c
 
-
 ### Workflow:
 1. Creating a Pycharm Project named as "ICP5". 
-2. 
+2. Generate the output manually.
 3. Run command prompt in the same folder.
-4. 
+4. Finding out the top TF-IDF's.
 4. Implement codes.
 5. Finally, created wiki report and take screenshot.
 
@@ -98,51 +97,63 @@
 
 ### B.Try with Lemmatization
 * OUTPUT:<br>
+`Synonyms for 1989-90: (21,0.948156267186613) (abroad,0.9220475298462458) (Luis,0.9037815447480366) (11,0.8890202577699662) (Man,0.8840178913714164) (Ismail,0.881873916761871) (19,0.8742056411293339) (Steve,0.873497118658601) (nine,0.8723091664973603) (bear,0.8702905996844108)`
+<br><br> <br>
+`Synonyms for 2009-10: (Sunderland,0.9167030252725222) (20,0.9111889370252672) (1999,0.9022921045787294) (89/90,0.8956983239817979) (21,0.8943543809056937) (first-team,0.8924326763285045) (nine,0.8805120289911528) (Gaulle,0.8770974609537054) (Football,0.8763759269621625) (Nigel,0.8720617660383392)`
+<br><br> <br>
+`Synonyms for Ireland: (Denmark,0.9943820170526618) (Brazil,0.994234618877633) (Norway,0.993559327298652) (Belfast,0.9930216399804997) (Argentina,0.9923480779192143) (Southampton,0.9910861979369829) (Senegal,0.9907976393493976) (Nigeria,0.9905537996936384) (Cole,0.9897437773104354) (Shrewsbury,0.9895668328342668)`
+<br><br> <br>
+`Synonyms for Samaras: (Tsipras,0.9993161408709407) (Democracy,0.9981166178569383) (Papandreou,0.9974721091896743) (Antonis,0.9969408174512877) (destabilize,0.9966781945700804) (Venizelos,0.9965727900100835) (DISY,0.996224628519696) (Dunham,0.9961560802582639) (Nordyke,0.9960827419074306) (Anastasiades,0.9960159702525779)`
+<br><br> <br>
+`Synonyms for foreign-born: (first-team,0.9545969023883566) (wolf,0.9427796659194446) (Sunderland,0.9393353704862727) (2001-02,0.9317517513122472) (20,0.9261975421257719) (89/90,0.9247864014002444) (national,0.9088910367060582) (Football,0.9076284698044248) (England,0.9058814077248422) (talent,0.9012984918929188)`
+<br><br> <br>
+`Synonyms for Funnye: (Marian,0.9624867111652393) (Sasha,0.9369445608430031) (Denver,0.9276359811382716) (Review,0.9232992650835002) (rarely,0.9128747204330121) (Frasier,0.9119820583378598) (style,0.9107895571507969) (Malia,0.9104492388217583) (Illinois,0.905028538968142) (Holt,0.903582368533498)`
+<br><br> <br>
+`Synonyms for 89/90: (squad,0.9529780633026961) (league,0.9456487355681628) (Football,0.9440543931766924) (World,0.9337510681871433) (Sunderland,0.9265022441035802) (20,0.9254713441643062) (foreign-born,0.924785887391211) (attendance,0.9081230703300988) (Welsh,0.9046400946379833) (1999,0.9015281398552191)`
+<br><br> <br>
+`Synonyms for Lottery: (organizer,0.9669752547717555) (theatre,0.9628433380814738) (gunman,0.9589242887843139) (Draft,0.9491603788759972) (music,0.9457493414250457) (pick,0.937042826812369) (worst,0.9367409062675994) (carnage,0.9347175261223447) (migrant,0.9342030009564452) (armed,0.9332680499921612)`
+<br><br> <br>
+`Synonyms for Glasgow: (Middlesbrough,0.9984904547525901) (Davies,0.9981101506068768) (Sheffield,0.9972497399131925) (Edinburgh,0.9962470920076013) (Chester,0.9961224004111745) (Newport,0.9957630036826702) (Thompson,0.9956691883172546) (Bristol,0.9952979674186717) (Nottingham,0.9948252981262382) (Wolverhampton,0.994357479453437)`
+<br><br> <br>
+`Synonyms for gs4: (gs5,0.8354381455218409) (HTC,0.8312752974699607) (active,0.8166046865329282) (Alpha,0.7885500132141203) (Sony,0.770294415740274) (port,0.7531484076297325) (Store,0.7478964482222248) (overall,0.7455248735139834) (s4,0.7365716309802731) (iPhone,0.7290960063777422)`
+<br><br> <br>
 
 ### C.Try with NGrams
 * OUTPUT:<br>
+`Synonyms for UK),: ((Manchester,,0.8190559570455747) ((Reading,,0.8012481232163268) ((France),,0.7980785645693973) ((Liverpool,,0.7922606405040824) ((Brazil),,0.7914232853622251) ((Nigeria),,0.7866036264213744) ((Ireland),,0.7852416422998612) ((Glasgow,,0.7786456830943536) ((Denmark),,0.7749030785263067) ((Netherlands),,0.7744502861580833)`
+<br><br> <br>
+`Synonyms for full:: (Allen,0.8389294918981434) ((Reading,,0.7680246800561534) ((Salford,,0.6941006119801721) ((West,0.6925541331329416) ((Serbia),,0.6863721616061184) ((Manchester,,0.6861516222955748) ((Netherlands),,0.6795388803694037) ((France),,0.6726350638584149) (UK),,0.6712102379984303) (Wilson,0.661850944431356)`
+<br><br> <br>
+`Synonyms for (France),: ((Finland),,0.8648343228711809) ((Ireland),,0.8586231096421645) ((Netherlands),,0.8557674921288698) ((Switzerland),,0.846200544443792) ((Birmingham,,0.8328115143022563) ((Brazil),,0.8312768823804695) ((Reading,,0.8260529204416449) ((Argentina),,0.825623495813109) ((Spain),,0.8188908672208086) ((Nigeria),,0.818506745984929)`
+<br><br> <br>
+`Synonyms for (Ireland),: (Murphy,0.9106425547592469) ((France),,0.8586236056263619) ((Greenwich,,0.8512932512941288) ((Iceland),,0.8468192211662678) (Doyle,0.8393569063418397) (Reid,0.829679907866602) ((Cambridge,,0.8281732738656109) (Brady,0.8263677799856258) ((Finland),,0.8252245281838757) ((Denmark),,0.81196596302076)`
+<br><br> <br>
+`Synonyms for (Liverpool,: ((Australia),,0.9070605122830259) (Watson,0.8777989681645554) ((Hungary),,0.8670850049458798) ((Belgium),,0.8635702244879698) ((Belfast,,0.8595627789768233) (Oldfield,0.85493925997677) ((Salford,,0.8443648606690707) ((Preston,,0.8439525973721296) (Cahill,0.8420500708917882) ((US),,0.837845583857351)`
+<br><br> <br>
+`Synonyms for map (Diego,0.644824841609271) (steam,0.6164848020907255) (reactor,0.5586134476440539) (Sydney,,0.5508485243240604) (DxOMark,0.5406121635361735) (plus,0.5381028315203665) (season.The,0.5335392818034059) (Active's,0.525077669360617) (lone,0.5220665485785662) (Blackburn,0.522018322124148)`
+<br><br> <br>
+`Synonyms for abroad (Nine,0.8827616710172548) (born,0.7510687164428044) (UK,,0.7469496157825155) (Four,0.7366585587881033) (Seven,0.698592331248698) (Eight,0.6836144074752406) (18,0.6624080297889492) (16,0.6260565497963034) (12,0.6110184866479422) (Diego,0.608021392841768)`
+<br><br> <br>
+`Synonyms for scanner: (fingerprint,0.9015751742696496) (scanner.,0.6906113717955565) (capacitive,0.6456036121478372) (dominates,0.5858724882137336) (scanner,,0.5751386432236928) (battery.,0.5276736745462508) (produces,0.519430799249455) (authentication,0.5067374201496242) (about.,0.5038991481014568) (M8,0.48352419583058204)`
+<br><br> <br>
+`Synonyms for foreign-born: (seven,0.597865041165935) (league,0.5627961473255062) (Fulham,0.5491569492690214) (20,0.5356563720885343) (CITY1989-90:,0.535154648489982) (two,0.5341963111789337) (five,0.5298852820226527) (retain,0.5270188303058887) (first-team,0.5080596643746451) (players,0.5069713387701751)`
+<br><br> <br>
+`Synonyms for 89/90: (squad,0.7414242066082252) (first-team,0.6971422585947904) (season,,0.6553853034120513) (stadium,,0.6345216690960082) (season,0.6226554022434487) (nine,0.6212317722611109) (Premiership,0.6026431366530745) (scene,0.5933080119983841) (Metal,,0.5855717522315874) (football's,0.5375557620244628)`
+<br><br> <br>
 
+## Task 3:
+### Compare the results from (a) , (b) and (c)
+<br><br>
+Top Results from TF-IDF for a and c were very similar, which isn't very surprising considering the tokens being evaluated were very much the same, except c had many of the same tokens repeated. However, the Word2Vec synonyms found for the top words seemed to be quite different between a and c, with c generating what I believe slightly more accurate results for synonyms.
+<br><br>
+The TF-IDF results came out very different for b which is understandable seeing as many lemmatized words would have been changed. The Word2Vec synonyms also turned out to be relatively accurate.
+<br><br>
 
+### Screenshot for results:
+****There is no screenshot for this ICP :) .<br><br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-============
-**Source Code**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
-
-**NewsFile.txt**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NewsFile.txt)
-
-**Output results file AS .ipynb**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.ipynb)
-
-Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/screenshot.png)
-
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_5)
-
-## Evaluation & Discussion:
-First, I faced issue installing sparks with python then i had to install python 2.4.17 to get it works.
-and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i managed to solve them very quick. Also, and my laptop has some issues. however, the 3 transformations and 3 actions were performed successfully.
+**Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_5)
 
 ## Conclusion:
 In conclusion, I was able to do assignment 4 with some help from google & youtube :) and my classmate.
-And I learned how to modify texts using Python. However, this ICP 4 was extremely hard to apply even with helps.
+And I learned how to modify texts using Python. However, this ICP 5 was not as hard as ICP4, But it was kind of hard to apply even with helps.
