@@ -43,40 +43,40 @@
 * Doc#4: The little bear caught a fish in the rocky brook.
 
 ## Task 1:
-### A. Find out the top TF-IDF words for the above input.
-(started, [0, 0, .6021, 0])
-(chasing, [0, 0, .6021, 0])
-(park, [.3010, 0, 0, 0])
-(caught, [0, 0, 0, .3010])
-(a, [0, 0, 0, .3010])
-(fish, [0, 0, 0, .3010])
-(fine, [0, .1249, 0, 0])
-(fat, [0, .1249, 0, 0])
-(trout, [0, .1249, 0, 0])
+### A. Find out the top TF-IDF words for the above input.<br>
+(started, [0, 0, .6021, 0])<br>
+(chasing, [0, 0, .6021, 0])<br>
+(park, [.3010, 0, 0, 0])<br>
+(caught, [0, 0, 0, .3010])<br>
+(a, [0, 0, 0, .3010])<br>
+(fish, [0, 0, 0, .3010])<br>
+(fine, [0, .1249, 0, 0])<br>
+(fat, [0, .1249, 0, 0])<br>
+(trout, [0, .1249, 0, 0])<br><br>
 
 
-### B. Find out the top TF-IDF words for the lemmatized input
-(start, [0, 0, .6021, 0])
-(chase, [0, 0, .6021, 0])
-(park, [.3010, 0, 0, 0])
-(catch, [0, 0, 0, .3010])
-(a, [0, 0, 0, .3010])
-(fish, [0, 0, 0, .3010])
-(fine, [0, .1249, 0, 0])
-(fat, [0, .1249, 0, 0])
-(trout, [0, .1249, 0, 0])
+### B. Find out the top TF-IDF words for the lemmatized input<br><br>
+(start, [0, 0, .6021, 0])<br>
+(chase, [0, 0, .6021, 0])<br>
+(park, [.3010, 0, 0, 0])<br>
+(catch, [0, 0, 0, .3010])<br>
+(a, [0, 0, 0, .3010])<br>
+(fish, [0, 0, 0, .3010])<br>
+(fine, [0, .1249, 0, 0])<br>
+(fat, [0, .1249, 0, 0])<br>
+(trout, [0, .1249, 0, 0])<br><br>
 
 
-### C. Find out the top TF-IDF words for the n-gram based input.
-(started, [0, 0, .6021, 0])
-(chasing, [0, 0, .6021, 0])
-(caught, [0, 0, 0, .4260])
-(a, [0, 0, 0, .4260])
-(fish, [0, 0, 0, .4260])
-(fine, [0, .2041, 0, 0])
-(fat, [0, .2041, 0, 0])
-(trout, [0, .2041, 0, 0])
-(park, [.1249, 0, 0, 0])
+### C. Find out the top TF-IDF words for the n-gram based input.<br>
+(started, [0, 0, .6021, 0])<br>
+(chasing, [0, 0, .6021, 0])<br>
+(caught, [0, 0, 0, .4260])<br>
+(a, [0, 0, 0, .4260])<br>
+(fish, [0, 0, 0, .4260])<br>
+(fine, [0, .2041, 0, 0])<br>
+(fat, [0, .2041, 0, 0])<br>
+(trout, [0, .2041, 0, 0])<br>
+(park, [.1249, 0, 0, 0])<br><br>
 
 ## Task 2:
 
