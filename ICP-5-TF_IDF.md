@@ -33,8 +33,76 @@
 
 -------------------------------------------
 
-## Implementation
+## Implementation & Solutions:
+================
 
+### Input:
+* Doc#1: The dog saw John in the park
+* Doc#2: The little bear saw the fine fat trout in the rocky brook.
+* Doc#3: The dog started chasing John.
+* Doc#4: The little bear caught a fish in the rocky brook.
+
+## Task 1:
+### A. Find out the top TF-IDF words for the above input.
+(started, [0, 0, .6021, 0])
+(chasing, [0, 0, .6021, 0])
+(park, [.3010, 0, 0, 0])
+(caught, [0, 0, 0, .3010])
+(a, [0, 0, 0, .3010])
+(fish, [0, 0, 0, .3010])
+(fine, [0, .1249, 0, 0])
+(fat, [0, .1249, 0, 0])
+(trout, [0, .1249, 0, 0])
+
+
+### B. Find out the top TF-IDF words for the lemmatized input
+(start, [0, 0, .6021, 0])
+(chase, [0, 0, .6021, 0])
+(park, [.3010, 0, 0, 0])
+(catch, [0, 0, 0, .3010])
+(a, [0, 0, 0, .3010])
+(fish, [0, 0, 0, .3010])
+(fine, [0, .1249, 0, 0])
+(fat, [0, .1249, 0, 0])
+(trout, [0, .1249, 0, 0])
+
+
+### C. Find out the top TF-IDF words for the n-gram based input.
+(started, [0, 0, .6021, 0])
+(chasing, [0, 0, .6021, 0])
+(caught, [0, 0, 0, .4260])
+(a, [0, 0, 0, .4260])
+(fish, [0, 0, 0, .4260])
+(fine, [0, .2041, 0, 0])
+(fat, [0, .2041, 0, 0])
+(trout, [0, .2041, 0, 0])
+(park, [.1249, 0, 0, 0])
+
+## Task 2:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+============
 **Source Code**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
 
