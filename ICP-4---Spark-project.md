@@ -9,75 +9,35 @@
 
 ## Workflow:
 1. import json file from stanfordcorenlp folder. 
-2. Creating a PycharmProject named as "New".
-3. run command prompt in the same folder which is this command : 
-4. Implement codes
-5. Finally, created wiki report and Recorded YouTube video.
+2. Creating a Pycharm Project named as "ICP4".
+3. Run command prompt in the same folder.
+4. Used this sentence as a simple example to run the code (from file "NewsFile.txt")
+> New York A strange message with a stacked on top of another mysteriously popped up on Samsung Galaxy devices this week.
+4. Implement codes.
+5. Finally, created wiki report and take screenshot.
 
 -------------------------------------------
 
 # Implementation
-## Part A of the Assignment;
-**Triplet Extraction**
-Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Triplets%20Code.txt)
-
-Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Triplets.png)
-
-
-## Part B of the Assignment;
-**WordNet Tasks**
-<br> 
-**1-Hyponym.**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
-<br> Screenshot for results:<br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hyponym.png)
-
-**2-Hypernym.**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hypernym%20Code.txt)
-<br> Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Hypernym.png)
-
-**3-Meronym.**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Meronym%20Code.txt)
-<br> Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Meronym.png)
-
-**4-Holonym.**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Hyponym%20Code.txt)
-<br> Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Holonym.png)
-
-**5-Entailment**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Entailment%20Code.txt)
-<br> Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/Entailment%20.png)
-
-**WordNet:**
-<br> Code: [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/WordNet%20Code.txt)
-<br> Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/screenshots/WordNet.png)
-
 
 **Source Code.py**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_3/Code%20Source.py)
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
 
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_3)
+**NewsFile.txt**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NewsFile.txt)
 
+**Output results file AS .ipynb**
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.ipynb)
 
-## For video check this link below : 
-[YouTube Link](https://youtu.be/7XMU9Uw-2ZA)
+Screenshot for results:
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/screenshot.png)
+
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_4)
 
 ## Evaluation & Discussion:
 First, I faced issue installing sparks with python then i had to install python 2.4.17 to get it works.
-and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i manged to solve them very quick.
-this was the orginal command:
-java -mx4M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000
-and this new command solved it:
-java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000
-just downgrade form 4G to 1G.
-however, the memory size wasn't enough to lunch the file so i had to make it up to 3Mb.
-
+and second I had problem connecting to the server so i googled for solution and it worked fine , the issue was said space is not enough but i managed to solve them very quick. Also, and my laptop has some issues. however, the 3 transformations and 3 actions were performed successfully.
 
 # Conclusion:
-In conclusion, I was able to do assignment 3 with some help from google and my classmate. And I learned how to modify texts using Python. However, this icp was hard to apply even with helps.
+In conclusion, I was able to do assignment 4 with some help from google & youtube :) and my classmate.
+And I learned how to modify texts using Python. However, this ICP 4 was extremely hard to apply even with helps.
