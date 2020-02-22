@@ -4,8 +4,6 @@
 * **Class ID:** 2
 
 ## Requirements:
-**Create a Spark project, to perform the data analysis on the given data file.**
-
 1. Generate the output (changesor transformations in the data) manually when the following tasks are applied on the input text. Show your output in details. 
 * a.Find out the top TF-IDF words for the above input.
 * b.Find out the top TF-IDF words for the lemmatized input
@@ -25,16 +23,11 @@
 
 
 
-
-
-
-
 ## Workflow:
-1. import json file from stanfordcorenlp folder. 
-2. Creating a Pycharm Project named as "ICP4".
+1. Creating a Pycharm Project named as "ICP5". 
+2. 
 3. Run command prompt in the same folder.
-4. Used this sentence as a simple example to run the code (from file "NewsFile.txt")
-> New York A strange message with a stacked on top of another mysteriously popped up on Samsung Galaxy devices this week.
+4. 
 4. Implement codes.
 5. Finally, created wiki report and take screenshot.
 
@@ -42,7 +35,7 @@
 
 ## Implementation
 
-**Source Code.py**
+**Source Code**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
 
 **NewsFile.txt**
@@ -54,7 +47,7 @@
 Screenshot for results:
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/screenshot.png)
 
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_4)
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_5)
 
 ## Evaluation & Discussion:
 First, I faced issue installing sparks with python then i had to install python 2.4.17 to get it works.
