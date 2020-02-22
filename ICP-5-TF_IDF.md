@@ -17,13 +17,7 @@
 3. Compare the results from (a) , (b) and (c
 
 
-
-
-
-
-
-
-## Workflow:
+### Workflow:
 1. Creating a Pycharm Project named as "ICP5". 
 2. 
 3. Run command prompt in the same folder.
@@ -33,8 +27,7 @@
 
 -------------------------------------------
 
-## Implementation & Solutions:
-================
+# Implementation & Solutions:
 
 ### Input:
 * Doc#1: The dog saw John in the park
@@ -79,6 +72,17 @@
 (park, [.1249, 0, 0, 0])<br><br>
 
 ## Task 2:
+
+### A.Try without NLP
+* OUTPUT:
+`Synonyms for UK),: (McCarthy,0.962571125569467) (Hughes,0.9521189049186779) (UK).Back,0.951461418806083) ((Ireland),,0.9501190786408459) ((France),,0.9489086530271561) (Brown,0.9470419258674517) ((South,0.9465999506383753) (Thomas,0.9438828876568712) (Hill,0.9436321760267647) (Davis,0.942268379579429)`
+
+
+### B.Try with Lemmatization
+* OUTPUT:
+
+### C.Try with NGrams
+* OUTPUT:
 
 
 
