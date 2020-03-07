@@ -20,17 +20,20 @@
 
 ## Implementation
 
+
+
+
 **Source Code.py**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
+[Link](=======)
+
 
 **NewsFile.txt**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NewsFile.txt)
 
-**Output results file AS .ipynb**
-[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.ipynb)
+
 
 Screenshot for results:
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/screenshot.png)
+
 
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_4)
 
