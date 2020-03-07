@@ -25,9 +25,13 @@
 2. Also, this code is to read CSV file<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/calling%20csv%20file.png)<br>
 3.Now here is 3 Transformations made in PyCharm<br>
-https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/3%20trans.png<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/3%20trans.png)<br>
 4. Here is 3 Actions made in PyCharm<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/3%20actions.png)<br>
+5. Making sure the code has no errors<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NO%20ERRORS.png)<br>
+<br>
+
 
 
 **Source Code.py**
