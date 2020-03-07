@@ -20,9 +20,14 @@
 -------------------------------------------
 
 ## Implementation
-1. 
-1. 
-
+1. Here is main code with calling library function and reading text file<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/main%20code%20with%20text%20file.png)<br>
+2. Also, this code is to read CSV file<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/calling%20csv%20file.png)<br>
+3.Now here is 3 Transformations made in PyCharm<br>
+https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/3%20trans.png<br>
+4. Here is 3 Actions made in PyCharm<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/3%20actions.png)<br>
 
 
 **Source Code.py**
