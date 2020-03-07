@@ -32,8 +32,8 @@
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NO%20ERRORS.png)<br>
 <br>
 
-Screenshot for results:
-
+### Screenshot for results:<br>
+Note: The code is running correctly with no errors, I just can't provide any outputs now with my laptop missing Spark environment.
 
 **Source Code.py**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
