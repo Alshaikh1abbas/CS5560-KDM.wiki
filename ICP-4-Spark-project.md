@@ -8,7 +8,8 @@
 **Perform at least 3 transformations and 3 actions on the data file.**   
 
 ## Workflow:
-1. import json file from stanfordcorenlp folder. 
+
+1. 1st, Install spark locally then import lib. 
 2. Creating a Pycharm Project named as "ICP4".
 3. Run command prompt in the same folder.
 4. Used this sentence as a simple example to run the code (from file "NewsFile.txt")
@@ -19,7 +20,8 @@
 -------------------------------------------
 
 ## Implementation
-
+1. 
+1. 
 
 
 
