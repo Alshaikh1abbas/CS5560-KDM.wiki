@@ -32,19 +32,14 @@
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NO%20ERRORS.png)<br>
 <br>
 
+Screenshot for results:
 
 
 **Source Code.py**
-[Link](=======)
-
+[Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/ICP4.py)
 
 **NewsFile.txt**
 [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_4/NewsFile.txt)
-
-
-
-Screenshot for results:
-
 
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_4)
 
