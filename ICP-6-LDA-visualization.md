@@ -24,7 +24,8 @@
 ### Screenshot for results:
 **There is no screenshot for this ICP :) .**<br><br>
 
-**Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_6)
+**Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/ICP6.py)
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_6)
 
 ## Conclusion:
 In conclusion, I was able to do assignment 4 with some help from google & youtube :) and my classmate.
