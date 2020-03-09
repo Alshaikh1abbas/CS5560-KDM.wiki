@@ -19,11 +19,6 @@
 
 # Implementation & Solutions:
 
-### Input:
-74186717) (Nottingham,0.9948252981262382) (Wolverhampton,0.994357479453437)`
-<br><br> <br>
-`Synonyms for gs4: (gs5,0.8354381455218409) (HTC,0.8312752974699607) (active,0.8166046865329282) (Alpha,0.7885500132141203) (Sony,0.770294415740274) (port,0.7531484076297325) (Store,0.7478964482222248) (overall,0.7455248735139834) (s4,0.7365716309802731) (iPhone,0.7290960063777422)`
-<br><br> <br>
 
 
 ### Screenshot for results:
