@@ -33,6 +33,10 @@
 **Seven Topics**<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/Visualization_7%20topics.png)<br><br>
 
+**Notes:**<br>
+I performed the code twice, first one was on seven topics and second time was on three topics,<br>
+and I just noticed that one topic has change to deferent new topic which is depends on the total of<br>
+topics that generated. However, most of the topics hasn't change when applying deferent number of topics.<br>
 
 **Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/ICP6.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_6)
