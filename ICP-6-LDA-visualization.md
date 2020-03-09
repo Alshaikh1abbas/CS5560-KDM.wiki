@@ -10,9 +10,10 @@
 ### Workflow:
 1. Creating a Pycharm Project named as "ICP6". 
 2. Getting open source text data from internet  i found this called "fake news.csv" .
-3. Call the text data  fake news.csv from local storage.
-4. Capture the outputs visualization results.
-5. Finally, created wiki report and take screenshot.
+3. Installing needed libraries on Py Charm like :( nltk, gensim, pandas, pyLDAvis, IPython).
+4. Call the text data  fake news.csv from local storage.
+5. Capture the outputs visualization results.
+6. Finally, created wiki report and take screenshot.
 
 -------------------------------------------
 
