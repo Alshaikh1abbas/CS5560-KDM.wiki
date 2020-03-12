@@ -20,7 +20,7 @@
 -------------------------------------------
 
 ### Screenshot for results:
-**Here is insertion values**<br>
+**Here is insertion values [Entities]:**<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/text_reviews.png)<br><br>
 
 **Here is Full Visualization graph**<br>
