@@ -4,14 +4,15 @@
 * **Class ID:** 2
 
 ## Requirements:
-1. Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization.<br>
-2. Write down the differences/similaritiesyou observed while running the model on different number of topics and words.<br>
+1. <br>
+1.Create your own ontology using Protégé tool and:
+a.Report the entitiesb.Report the predicatesc.Report the triplets
+2.Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)
+
 
 ### Workflow:
-1. Creating a Pycharm Project named as "ICP6". 
-2. Getting open source text data from internet  i found this called "fake news.csv" .
-3. Installing needed libraries on Py Charm like :( nltk, gensim, pandas, pyLDAvis, IPython).
-4. Call the text data  fake news.csv from local storage.
+1. Creating a new Project named as "ICP7" on Protege. 
+2. 
 5. Capture the outputs visualization results.
 6. Finally, created wiki report and take screenshot.
 
