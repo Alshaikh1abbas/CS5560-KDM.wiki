@@ -21,12 +21,13 @@
 
 ### Screenshot for results:
 **Here is insertion values [Entities]:**<br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/text_reviews.png)<br><br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Entities.png)<br><br>
 
+<br>**Note: this example about Life forms**<br>
 **Here is Full Visualization graph**<br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/text_reviews.png)<br><br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Full%20Visualization%20graph.png)<br><br>
 
-**Source Code for the 'OWL Syntax' file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/ICP6.py)<br>
+**Source Code for the 'OWL Syntax' file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Life%20forms.owl)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_7)
 
 ## Conclusion:
