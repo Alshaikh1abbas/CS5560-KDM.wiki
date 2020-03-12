@@ -12,19 +12,21 @@
 
 
 ### Workflow:
-1. Creating a new Project named as "ICP7" on Protege. 
-2. 
+1. Creating a new Project named as 'Life forms' and put it inside folder called "ICP7" on Protege. 
+2. Start insert values to create actual results.
 5. Capture the outputs visualization results.
 6. Finally, created wiki report and take screenshot.
 
 -------------------------------------------
 
 ### Screenshot for results:
-**Text reviews.**<br>
+**Here is insertion values**<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/text_reviews.png)<br><br>
 
+**Here is Full Visualization graph**<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/text_reviews.png)<br><br>
 
-**Source Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/ICP6.py)<br>
+**Source Code for the 'OWL Syntax' file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_6/ICP6.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_7)
 
 ## Conclusion:
