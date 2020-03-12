@@ -4,11 +4,11 @@
 * **Class ID:** 2
 
 ## Requirements:
-1. Create your own ontology using Protégé tool and:
- a. Report the entitiesb.
- b. Report the predicatesc.
- c. Report the triplets
-2. Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)
+1. Create your own ontology using Protégé tool and:<br>
+ a. Report the entitiesb.<br>
+ b. Report the predicatesc.<br>
+ c. Report the triplets<br>
+2. Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)<br>
 
 
 ### Workflow:
