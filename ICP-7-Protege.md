@@ -14,8 +14,9 @@
 ### Workflow:
 1. Creating a new Project named as 'Life forms' and put it inside folder called "ICP7" on Protege. 
 2. Start insert values to create actual results.
-5. Capture the outputs visualization results.
-6. Finally, created wiki report and take screenshot.
+3. Display your ontology using VOWL link
+4. Capture the outputs visualization results.
+5. Finally, created wiki report and take screenshot.
 
 -------------------------------------------
 
@@ -24,7 +25,8 @@
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Entities.png)<br><br>
 
 <br>**Note: this example about Life forms**<br>
-**Here is Full Visualization graph**<br>
+**Here is Full Visualization graph**<br><br>
+
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Full%20Visualization%20graph.png)<br><br>
 
 **Source Code for the 'OWL Syntax' file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Life%20forms.owl)<br>
