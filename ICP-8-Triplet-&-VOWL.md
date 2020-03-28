@@ -49,7 +49,19 @@ _* Student, Person, AcademicStaff, Paper ._
 <br>_* Protein, Disease, Gene ._
 
 
-**Source Code for the 'OWL Syntax' file:**
+### Screenshot for results:
+**Class Hierarchy & Entities:**<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Class%20Hierarchy.png)<br><br>
+
+**Individuals by Class:**<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Individuals%20by%20Class.png)<br><br>
+
+<br>**Note: this example about Life forms**<br>
+**Here is Full Visualization graph**<br><br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Full%20Visualization%20graph.png)<br><br>
+
+
+
 
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)
 
