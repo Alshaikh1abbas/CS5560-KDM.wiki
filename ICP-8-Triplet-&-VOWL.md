@@ -23,6 +23,10 @@ THE WORK DONE IN 2 PARTS: <BR>
 4. Connect to server.
 <br> `java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000`.
 4. Call the 2 sentences (Abstract 1) & (Abstract 2).
+  * Abstract 1:
+         *`Linda is PhD student . she is studying at the University of Missouri Kansas City . she is doing her PhD in the area of natural language processing . she has a friend called Brenda who is an MSc student in the same College. Linda also works a grader in the University. There are a few other academic staff who work along with Linda`.
+  * Abstract 2:
+         *`A Gene, which is a short form of genetic material acts as a gourd creating proteins human body. a mutation in gene is the real cause of a disease. a mutation in the gene affect proteins in the body which cause disease. there is a lot of research going on about identifying diseases and the corresponding proteins affected. the diseases and their corresponding proteins are cited in a lot of papers and these are called citations. a great deal of details about genes proteins and diseases are discussed in the citations. Citations are an essential part of the academic research`.
 5. Run the python code to do the triplet extraction on both sentences.
 
 ### PART 2: on Protege
