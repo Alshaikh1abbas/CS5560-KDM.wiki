@@ -41,10 +41,10 @@ THE WORK DONE IN 2 PARTS: <BR>
 [1]- List the unique Predicates : <br>
 _* CitedBy, FriendOf, SubClassOf, InstanceOf ._
 _* Discusses, Discussed_In, Codes_For, Is_Coded_By, Involved_In ._
-[2]- List the unique Subjects:<br>
+<br>[2]- List the unique Subjects:<br>
 _* Linda, Brenda, PhDStudent ._
 _* Citation ._
-[3]- List the unique Objects:<br>
+<br>[3]- List the unique Objects:<br>
 _* Student, Person, AcademicStaff, Paper ._
 _* Protein, Disease, Gene ._
 
