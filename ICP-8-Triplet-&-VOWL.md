@@ -21,9 +21,9 @@ THE WORK DONE IN 2 PARTS: <BR>
 2. As we did in ICP_3 we do triplet extraction from sentences python.
 3. Import StanfordCoreNLP after downloaded it in my pc.
 4. Connect to server
- *'java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000'
-4. Capture the outputs visualization results.
-5. Finally, created wiki report and take screenshot.
+<br> `java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000`
+4. 
+5. 
 
 ### PART 2: on Protege
 1. Creating a new Project named as 'ICP8' and put it inside folder called "ICP_8" on Protege. 
@@ -34,17 +34,10 @@ THE WORK DONE IN 2 PARTS: <BR>
 
 
 
+**Source Code for the 'OWL Syntax' file:**
 
-### Screenshot for results:
-**Here is insertion values [Entities]:**<br>
-![](    )<br><br>
-
-
-
-**Source Code for the 'OWL Syntax' file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_7/Life%20forms.owl)<br>
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_7)
-
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)
 
 ## Conclusion:
-In conclusion, I was able to do assignment 7. It was super easy to learn and apply.
-And I learned how to modify texts using Protégé tool to get the visualization results. However, this ICP 7 was not as hard as ICP4, But it was kind of hard to apply even with helps.
+In conclusion, I was able to do assignment 8 and it was similar to ICP3 & ICP 7. It was super easy to learn and apply.
+And I learned how to modify texts using Protégé tool to get the visualization results. However, this ICP 8 was not as hard as ICP4, But it was kind of hard to apply even with helps.
