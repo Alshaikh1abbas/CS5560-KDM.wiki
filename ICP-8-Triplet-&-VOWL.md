@@ -40,13 +40,13 @@ THE WORK DONE IN 2 PARTS: <BR>
 ### In Both Abstracts 1 & 2:
 [1]- List the unique Predicates : <br>
 _* CitedBy, FriendOf, SubClassOf, InstanceOf ._
-_* Discusses, Discussed_In, Codes_For, Is_Coded_By, Involved_In ._
+<br>_* Discusses, Discussed_In, Codes_For, Is_Coded_By, Involved_In ._
 <br>[2]- List the unique Subjects:<br>
 _* Linda, Brenda, PhDStudent ._
-_* Citation ._
+<br>_* Citation ._
 <br>[3]- List the unique Objects:<br>
 _* Student, Person, AcademicStaff, Paper ._
-_* Protein, Disease, Gene ._
+<br>_* Protein, Disease, Gene ._
 
 
 **Source Code for the 'OWL Syntax' file:**
