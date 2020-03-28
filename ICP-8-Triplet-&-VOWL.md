@@ -60,10 +60,9 @@ _* Student, Person, AcademicStaff, Paper ._
 **Here is Full Visualization graph**<br><br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Full%20Visualization%20graph.png)<br><br>
 
-
-**OWL file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.owx)
-**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.py)
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)
+**OWL file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.owx)<br>
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.py)<br>
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)<br>
 
 ## Conclusion:
 In conclusion, I was able to do assignment 8 and it was similar to ICP3 & ICP 7. It was super easy to learn and apply.
