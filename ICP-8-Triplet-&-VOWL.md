@@ -37,6 +37,20 @@ THE WORK DONE IN 2 PARTS: <BR>
 5. Finally, created wiki report and take screenshot.
 
 
+# In Both Abstracts 1 & 2:
+
+[1]- List the unique Predicates : 
+*  CitedBy, FriendOf, SubClassOf, InstanceOf .
+* Discusses, Discussed_In, Codes_For, Is_Coded_By, Involved_In .
+
+[2]- List the unique Subjects:
+* Linda, Brenda, PhDStudent .
+* Citation .
+
+[3]- List the unique Objects:
+* Student, Person, AcademicStaff, Paper .
+* Protein, Disease, Gene .
+
 
 **Source Code for the 'OWL Syntax' file:**
 
