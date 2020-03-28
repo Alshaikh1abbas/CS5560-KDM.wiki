@@ -12,15 +12,28 @@
   * List the unique Objects <O>
 4. Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)<br>
 
+-------------------------------------------
 
 ### Workflow:
-1. Creating a new Project named as 'Life forms' and put it inside folder called "ICP7" on Protege. 
+THE WORK DONE IN 2 PARTS: <BR>
+### PART 1: on Python
+1. Creating a new Project named as 'ICP8' and put it inside folder called "ICP_8" . 
+2. As we did in ICP_3 we do triplet extraction from sentences python.
+3. Import StanfordCoreNLP after downloaded it in my pc.
+4. Connect to server
+ *'java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000'
+4. Capture the outputs visualization results.
+5. Finally, created wiki report and take screenshot.
+
+### PART 2: on Protege
+1. Creating a new Project named as 'ICP8' and put it inside folder called "ICP_8" on Protege. 
 2. Start insert values to create actual results.
 3. Display your ontology using VOWL link
 4. Capture the outputs visualization results.
 5. Finally, created wiki report and take screenshot.
 
--------------------------------------------
+
+
 
 ### Screenshot for results:
 **Here is insertion values [Entities]:**<br>
