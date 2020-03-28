@@ -38,7 +38,6 @@ THE WORK DONE IN 2 PARTS: <BR>
 
 
 
-
 **Source Code for the 'OWL Syntax' file:**
 
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)
