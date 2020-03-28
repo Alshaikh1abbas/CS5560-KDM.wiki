@@ -61,8 +61,8 @@ _* Student, Person, AcademicStaff, Paper ._
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Full%20Visualization%20graph.png)<br><br>
 
 
-
-
+**OWL file:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.owx)
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/ICP8.py)
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_8)
 
 ## Conclusion:
