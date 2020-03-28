@@ -20,10 +20,10 @@ THE WORK DONE IN 2 PARTS: <BR>
 1. Creating a new Project named as 'ICP8' and put it inside folder called "ICP_8" . 
 2. As we did in ICP_3 we do triplet extraction from sentences python.
 3. Import StanfordCoreNLP after downloaded it in my pc.
-4. Connect to server
-<br> `java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000`
-4. 
-5. 
+4. Connect to server.
+<br> `java -mx1024M -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout 15000`.
+4. Call the 2 sentences (Abstract 1) & (Abstract 2).
+5. Run the python code to do the triplet extraction on both sentences.
 
 ### PART 2: on Protege
 1. Creating a new Project named as 'ICP8' and put it inside folder called "ICP_8" on Protege. 
