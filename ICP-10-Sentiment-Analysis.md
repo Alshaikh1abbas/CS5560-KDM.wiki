@@ -21,6 +21,10 @@ THE WORK DONE IN 2 PARTS: <BR>
 5. Finally, created wiki report and take screenshot.
 
 
+
+After changing the "threshold_factor = 0.8" from 0.8 to 0.6 .
+
+
 ### Screenshot for results:
 **Class Hierarchy & Entities:**<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Class%20Hierarchy.png)<br><br>
