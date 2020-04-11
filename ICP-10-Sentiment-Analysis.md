@@ -16,7 +16,7 @@
 1. Creating a new Project named as 'ICP10' and put it inside folder called "ICP_10" . 
 2. Install the needed library for running the python code.
 3. Download the "Source Code 10" in my pc and run it on PyCharm.
-4. Run the changes in two parts.
+4. Run the changes in two parts (test ratio & validation reviews).
 4. Capture the outputs visualization results.
 5. Finally, created wiki report and take screenshot.
 
@@ -32,28 +32,18 @@ The **Left picture** is the results before any change<br>
 The **Right picture** is the results after the change<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/compare.png)<br>
 We can see some changes like **datapoints** and predictions.<br>
-Also, the **Top 10 words** for sure changed. But the review hasn't changed at all and _increased_ positive points about 0.02 only.<br>
+Also, the **Top 10 words** for sure changed.<br>
+But the review hasn't changed at all and _increased_ positive points about 0.02 only.<br>
 
-I changed the Good reviews To Bad reviews, and here was my input reviews were:
+4. I changed the **Good reviews** To **Bad reviews**, and here was my input reviews were:<br>
 `It is an awful movie.`<br>
-'This is a stupid movie. I don't like it.'<br>
-'The cinematography is not good at all.'<br>
-'The story was not strong but it was good story.'<br>
+`This is a stupid movie. I don't like it.`<br>
+`The cinematography is not good at all.`<br>
+`The story was not strong but it was good story.`<br>
+So, the overall **Predicted sentiment** results changed from (Positive) to (Negative). See the results<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/reviews%20before%20%26%20after.png)<br><br>
 
-
-### Screenshot for results:
-**Class Hierarchy & Entities:**<br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Class%20Hierarchy.png)<br><br>
-
-**Individuals by Class:**<br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Individuals%20by%20Class.png)<br><br>
-
-<br>**Note: this example about Life forms**<br>
-**Here is Full Visualization graph**<br><br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_8/Full%20Visualization%20graph.png)<br><br>
-
-
-**Python Code:** [Link]()<br>
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/Sentiment_Analysis.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_10)<br>
 
 ## Conclusion:
