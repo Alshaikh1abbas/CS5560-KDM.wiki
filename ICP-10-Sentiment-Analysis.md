@@ -5,7 +5,8 @@
 
 ## Requirements:
 * Perform the following:
-1. Use the source code and change the train/test ratio and compare your findings with original train/test split (80/20). Explain why you are observing these changes (if any).<br>
+1. Use the source code and change the train/test ratio and compare your findings with original train/test split (80/20).<br>
+Explain why you are observing these changes (if any).<br>
 2. Also change the validation reviews and run the model again. Report any changes you observe and explain your results. <br>
 
 -------------------------------------------
