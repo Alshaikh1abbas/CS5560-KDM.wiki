@@ -31,7 +31,8 @@
 The **Left picture** is the results before any change<br>
 The **Right picture** is the results after the change<br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/compare.png)<br>
-
+We can see some changes like **datapoints** and predictions.<br>
+Also, the **Top 10 words** for sure changed. But the review hasn't changed at all and _increased_ positive points about 0.02 only.<br>
 
 I changed the Good reviews To Bad reviews, and here was my input reviews were:
 `It is an awful movie.`<br>
