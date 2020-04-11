@@ -47,5 +47,5 @@ So, the overall **Predicted sentiment** results changed from (Positive) to (Nega
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_10)<br>
 
 ## Conclusion:
-In conclusion, I was able to do assignment 8 and it was similar to ICP3 & ICP 7. It was super easy to learn and apply.
-And I learned how to modify texts using Protégé tool to get the visualization results. However, this ICP 8 was not as hard as ICP4, But it was kind of hard to apply even with helps.
+In conclusion, I was able to do assignment 10 and it was super easy not like ICP 7. It was super easy to learn and apply.
+And I learned how to do Sentiment Analysis on movies reviews and see some changes. However, this ICP 10 was important for doing some NLP extraction of texts or corps.
