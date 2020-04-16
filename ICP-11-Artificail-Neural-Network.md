@@ -14,7 +14,7 @@
 -------------------------------------------
 
 ### Workflow:
-1. Creating a new Project named as 'ICP11' and put it inside folder called "ICP_10" . 
+1. Creating a new Project named as 'ICP_11' and put it inside folder called "ICP_11" . 
 2. start project in google Colab.
 3. Download the "Source Code 11" in my pc and run it on Colab.
 4. Run the changes & report the different.
@@ -22,8 +22,11 @@
 5. Finally, created wiki report and take screenshot.
 
 ### Implementation: 
-1. Installing the needed library from NLTK for movie reviews. <br>
-<br><br>
+1. Using deferent datasets from internet. <br>
+Website: https://keras.io/datasets/
+Datasets name: "Fashion-MNIST database of fashion articles".
+And here is to import fashion_mnist.
+pic1<br><br>
 
 2. Run the code on Colab with no change for now, & here is the results.<br>
 <br><br>
@@ -34,7 +37,7 @@ The **Right picture** is the results after the change<br>
 
 
 
-website: https://keras.io/datasets/
+
 
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/Sentiment_Analysis.py)<br>
