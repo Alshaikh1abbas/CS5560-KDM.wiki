@@ -46,8 +46,7 @@ Dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a 
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/screenshots/07.png)<br><br>
 
 ### [4] Any other observation that you have made.<br>
-As we can see here shows the .
-
+From last picture we can observe the changes and the results how it's showing the 5 images from the datasets.<br>
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/ICP_11.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_11)<br>
