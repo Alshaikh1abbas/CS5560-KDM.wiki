@@ -6,10 +6,10 @@
 ## Requirements:
 * Perform the following:
 1. Use the source code for CNN and run it on a different data set and report the following:<br>
-  * a)accuracy of the model.
-  * b)Describe the Data set.
-  * c)Hyper parameters that you have used.
-  * d)Any other observation that you have made.
+  * [a] accuracy of the model.
+  * [b] Describe the Data set.
+  * [c] Hyper parameters that you have used.
+  * [d] Any other observation that you have made.
 
 -------------------------------------------
 
