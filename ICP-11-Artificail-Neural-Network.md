@@ -23,7 +23,7 @@
 
 ### Implementation: 
 1. Installing the needed library from NLTK for movie reviews. <br>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/00_install_lib.png)<br><br>
+<br><br>
 
 2. Run the code on Colab with no change for now, & here is the results.<br>
 <br><br>
