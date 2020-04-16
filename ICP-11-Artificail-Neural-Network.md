@@ -34,13 +34,18 @@ And, here is the rest to Predict and Print then Check our predictions.
 pic3<br>
 
 3. Next, Our report !! .<br>
-* [1] accuracy of the model.<br>
+### [1] accuracy of the model.<br>
+pic 04
 
-* [2] Describe the Data set.<br>
+### [2] Describe the Data set.<br>
+Fashion-MNIST database of fashion articles.<br>
+Dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a test set of 10,000 images. This dataset can be used as a drop-in replacement for MNIST. The class labels are:<br>
+pic 05
 
-* [3] Hyper parameters that you have used.<br>
+### [3] Hyper parameters that you have used.<br>
+pic 6
 
-* [4] Any other observation that you have made.<br>
+### [4] Any other observation that you have made.<br>
 
 
 
