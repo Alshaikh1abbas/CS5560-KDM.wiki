@@ -53,5 +53,4 @@ pic 6
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_11)<br>
 
 ## Conclusion:
-In conclusion, I was able to do assignment 10 and it was super easy not like ICP 7. It was super easy to learn and apply.
-And I learned how to do Sentiment Analysis on movies reviews and see some changes. However, this ICP 10 was important for doing some NLP extraction of texts or corps.
+In conclusion, I learned how to use Artificial Neural Network in python and Colab .and what is Autoencoder and how to train and predict with your code. Also how to visualize the result. I was able to do assignment 10 and it was super easy not like ICP 7. And I learned how to do Sentiment Analysis on movies reviews and see some changes.  However, this ICP 11 was super easy with Colab since it's easy environments to use and yes It was super easy to learn and apply. 
