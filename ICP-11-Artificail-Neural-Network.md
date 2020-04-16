@@ -1,0 +1,40 @@
+### Student Info:
+* **Github:** [GitHub Link](https://github.com/Alshaikh1abbas/CS5560-KDM)
+* **Name:** Abbas Alshaikh
+* **Class ID:** 2
+
+## Requirements:
+* Perform the following:
+1. Use the source code for CNN and run it on a different data set and report the following:<br>
+  * a)accuracy of the model.
+  * b)Describe the Data set.
+  * c)Hyper parameters that you have used.
+  * d)Any other observation that you have made.
+
+-------------------------------------------
+
+### Workflow:
+1. Creating a new Project named as 'ICP11' and put it inside folder called "ICP_10" . 
+2. start project in google Colab.
+3. Download the "Source Code 11" in my pc and run it on Colab.
+4. Run the changes & report the different.
+4. Capture the outputs visualization results.
+5. Finally, created wiki report and take screenshot.
+
+### Implementation: 
+1. Installing the needed library from NLTK for movie reviews. <br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/00_install_lib.png)<br><br>
+
+2. Run the code on Colab with no change for now, & here is the results.<br>
+<br><br>
+
+3. Next, run the code but change the ++++++++ from ---- to ---- to see the differences.<br>
+The **Left picture** is the results before any change<br>
+The **Right picture** is the results after the change<br>
+
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_10/Sentiment_Analysis.py)<br>
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_11)<br>
+
+## Conclusion:
+In conclusion, I was able to do assignment 10 and it was super easy not like ICP 7. It was super easy to learn and apply.
+And I learned how to do Sentiment Analysis on movies reviews and see some changes. However, this ICP 10 was important for doing some NLP extraction of texts or corps.
