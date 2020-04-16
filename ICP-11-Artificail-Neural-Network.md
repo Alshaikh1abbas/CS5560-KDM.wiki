@@ -28,15 +28,19 @@ Datasets name: "Fashion-MNIST database of fashion articles".
 And here is to import fashion_mnist.
 pic1<br><br>
 
-2. Run the code on Colab with no change for now, & here is the results.<br>
-<br><br>
+2. Run the code on Colab with no change & here is full code.<br>
+pic 2<br>
+And, here is the rest to Predict and Print then Check our predictions.
+pic3<br>
 
-3. Next, run the code but change the ++++++++ from ---- to ---- to see the differences.<br>
-The **Left picture** is the results before any change<br>
-The **Right picture** is the results after the change<br>
+3. Next, Our report !! .<br>
+* [1] accuracy of the model.<br>
 
+* [2] Describe the Data set.<br>
 
+* [3] Hyper parameters that you have used.<br>
 
+* [4] Any other observation that you have made.<br>
 
 
 
