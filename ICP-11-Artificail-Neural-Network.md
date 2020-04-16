@@ -23,9 +23,9 @@
 
 ### Implementation: 
 1. Using deferent datasets from internet. <br>
-Website: https://keras.io/datasets/
-Datasets name: "Fashion-MNIST database of fashion articles".
-And here is to import fashion_mnist.
+Website: https://keras.io/datasets/ <br>
+Datasets name: "Fashion-MNIST database of fashion articles".<br>
+And here is to import fashion_mnist. <br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/screenshots/01.png)<br><br>
 
 2. Run the code on Colab with no change & here is full code.<br>
