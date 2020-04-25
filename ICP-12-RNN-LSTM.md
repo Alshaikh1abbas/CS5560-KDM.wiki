@@ -5,11 +5,12 @@
 
 ## Requirements:
 * Perform the following:
-1. a)	The data in spam.csv file has a class imbalance issue.<br>
+1. The data in spam.csv file has a class imbalance issue.<br>
 Usually there are various techniques to handle class imbalance in the data, but the two widely used one are:<br>
   * [A] Random Oversampling: Randomly duplicate examples in the minority class.<br>
   * [B] Random Undersampling: Randomly delete examples in the majority class.<br>
 <br>
+
 2. ICP Tasks:<br>
   * [A] Solve the data imbalance issue with either random Undersampling or random oversampling.<br>
   * [B] Report on new class ratio.<br>
@@ -52,8 +53,8 @@ Dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a 
 ### [4] Any other observation that you have made.<br>
 From last picture we can observe the changes and the results how it's showing the 5 images from the datasets.<br>
 
-**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/ICP_11.py)<br>
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_11)<br>
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/ICP_12.py)<br>
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12)<br>
 
 ## Conclusion:
 In conclusion, I learned how to use Artificial Neural Network in python and Colab .and what is Autoencoder and how to train and predict with your code. Also how to visualize the result. I was able to do assignment 10 and it was super easy not like ICP 7. And I learned how to do Sentiment Analysis on movies reviews and see some changes.  However, this ICP 11 was super easy with Colab since it's easy environments to use and yes It was super easy to learn and apply. 
