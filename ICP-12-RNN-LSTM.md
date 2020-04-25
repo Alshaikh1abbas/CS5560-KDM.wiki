@@ -5,18 +5,22 @@
 
 ## Requirements:
 * Perform the following:
-1. Use the source code for CNN and run it on a different data set and report the following:<br>
-  * [a] accuracy of the model.
-  * [b] Describe the Data set.
-  * [c] Hyper parameters that you have used.
-  * [d] Any other observation that you have made.
+1. a)	The data in spam.csv file has a class imbalance issue.<br>
+Usually there are various techniques to handle class imbalance in the data, but the two widely used one are:<br>
+  * [A] Random Oversampling: Randomly duplicate examples in the minority class.<br>
+  * [B] Random Undersampling: Randomly delete examples in the majority class.<br>
+<br>
+2. ICP Tasks:<br>
+  * [A] Solve the data imbalance issue with either random Undersampling or random oversampling.<br>
+  * [B] Report on new class ratio.<br>
+  * [C] Compare the model performance on this modified data.<br>
 
 -------------------------------------------
 
 ### Workflow:
 1. Creating a new Project named as 'ICP_11' and put it inside folder called "ICP_11" . 
 2. start project in google Colab.
-3. Download the "Source Code 11" in my pc and run it on Colab.
+3. Download the "Source Code 12" in my pc and run it on Colab.
 4. Run the changes & report the different.
 4. Capture the outputs visualization results.
 5. Finally, created wiki report and take screenshot.
