@@ -27,11 +27,22 @@ Usually there are various techniques to handle class imbalance in the data, but 
 5. Finally, created wiki report and take screenshot.
 
 ### Implementation: 
-1. 
-<br><br>
+1. 1st upload the Data 'spam.csv' on googleDrive to call it later on Colab.
+spam.csv Link: https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/Code%20Data/spam.csv <br>
+This is the function to read the file from google drive.<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/2.png)<br><br>
 
-2. 
-<br><br>
+2. At beginning run the Python code on google Colab with no changes.<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/screenshots/02.png)<br><br>
+
+3. Run the code again with editing the code. <br>
+Here is the new code link: [New python code](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py) <br>
+<br>
+
+4. These to import needed functions to run the code. <br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/1.png)<br><br>
+
+5. 
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12/ICP_12)<br>
