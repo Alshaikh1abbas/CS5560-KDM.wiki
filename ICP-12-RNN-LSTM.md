@@ -49,7 +49,7 @@ Here is the new code link: [New python code](https://github.com/Alshaikh1abbas/C
 * Result Before changes.<BR>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/before.png)<br><br>
 * Result After changes.<BR>
-![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/before.png)<br><br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/after.png)<br><br>
 
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py)<br>
