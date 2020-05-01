@@ -33,8 +33,8 @@ Usually there are various techniques to handle class imbalance in the data, but 
 2. 
 <br><br>
 
-**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_11/ICP_12.py)<br>
-**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12)<br>
+**Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py)<br>
+**All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12/ICP_12)<br>
 
 ## Conclusion:
 In conclusion, I learned how to use Artificial Neural Network in python and Colab .and what is Autoencoder and how to train and predict with your code. Also how to visualize the result. And learned how to change data with uploaded files in google drive. I was able to do assignment 12 and it was super easy not like ICP 7. And I learned how to do Sentiment Analysis on movies reviews and see some changes.  However, this ICP 12 was super easy with Colab since it's easy environments to use and yes It was super easy to learn and apply. 
