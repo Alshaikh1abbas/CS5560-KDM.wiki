@@ -42,7 +42,15 @@ Here is the new code link: [New python code](https://github.com/Alshaikh1abbas/C
 4. These to import needed functions to run the code. <br>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/1.png)<br><br>
 
-5. 
+5. Now we need to understand the file content as showing below.<br>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/3.png)<br><br>
+
+6. Finally, compare the result before & after changes.<br>
+* Result Before changes.<BR>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/before.png)<br><br>
+* Result After changes.<BR>
+![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/before.png)<br><br>
+
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12/ICP_12)<br>
