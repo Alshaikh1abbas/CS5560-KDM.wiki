@@ -51,6 +51,7 @@ Here is the new code link: [New python code](https://github.com/Alshaikh1abbas/C
 * Result After changes.<BR>
 ![](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/screenshot/after.png)<br><br>
 
+7. Comparing in two models we can notice that the performance has changed and improved on this modified data, and the data was read faster than before because there was balance between reading the data from same file.<br>
 
 **Python Code:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/blob/master/ICP_12/ICP_12/ICP12%20code.py)<br>
 **All other files:** [Link](https://github.com/Alshaikh1abbas/CS5560-KDM/tree/master/ICP_12/ICP_12)<br>
